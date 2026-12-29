@@ -1,0 +1,3 @@
+Durante el primer trimestre del proyecto se digitalizaron 9 de los 22 trámites priorizados, lo que representa un avance del 41 % frente al 50 % planificado. Se completó el módulo de mesa de partes virtual y se capacitó a 45 trabajadores administrativos.
+
+El retraso se debe a la demora en la entrega de los requisitos por parte de dos áreas usuarias y a la falta de un entorno de pruebas independiente para validar los flujos.

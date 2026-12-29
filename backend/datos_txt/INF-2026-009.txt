@@ -1,0 +1,3 @@
+Durante 320 horas de práctica en la oficina de soporte técnico se atendieron 168 solicitudes de usuarios, principalmente por fallas de impresión, accesos a cuentas y configuración de equipos. Se participó en el mantenimiento preventivo de 40 computadoras y en la documentación de procedimientos de atención.
+
+Se aprendió el uso del sistema de tickets y se detectó que el 35 % de las solicitudes se repetía por falta de guías de autoayuda para los usuarios.

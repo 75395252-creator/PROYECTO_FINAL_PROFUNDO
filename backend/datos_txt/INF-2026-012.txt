@@ -1,0 +1,3 @@
+La institución almacena actualmente sus copias de seguridad en discos externos ubicados en la misma sala del servidor, sin copia fuera del sitio. Una falla eléctrica o un siniestro pondría en riesgo toda la información crítica de la entidad.
+
+Se requiere un esquema de respaldo automático que incluya una copia en la nube con cifrado, pruebas periódicas de restauración y un costo mensual predecible.

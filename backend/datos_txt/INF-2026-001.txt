@@ -1,0 +1,1 @@
+Durante el monitoreo realizado entre el 1 y el 9 de marzo de 2026, se observó que los servidores de aplicaciones principales alcanzaron picos de uso de CPU del 92 % entre las 10:00 y 13:00 horas. Asimismo, el consumo de memoria RAM se mantuvo en un promedio del 84 %, provocando tiempos de respuesta superiores a 3.5 segundos en las consultas a la base de datos transaccional.

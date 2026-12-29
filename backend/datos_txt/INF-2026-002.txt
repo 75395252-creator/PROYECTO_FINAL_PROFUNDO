@@ -1,0 +1,1 @@
+Se ejecutaron pruebas de penetración y análisis estático sobre cuatro portales internos. Se detectaron dos vulnerabilidades de severidad media relacionadas con encabezados HTTP inseguros y ausencia de límite de intentos en el inicio de sesión. No se hallaron fallos críticos de inyección SQL.

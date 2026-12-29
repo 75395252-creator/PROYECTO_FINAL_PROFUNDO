@@ -1,0 +1,3 @@
+En la fecha se reunió el Comité de Seguridad de la Información con la asistencia de seis integrantes. Se revisó el estado de las vulnerabilidades detectadas en la última auditoría y se informó que dos de ellas ya fueron corregidas.
+
+Se acordó fijar un calendario trimestral de revisiones y designar a un responsable por cada área para el seguimiento de las acciones pendientes.
