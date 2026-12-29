@@ -38,8 +38,8 @@ flowchart TD
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/USUARIO/REPOSITORIO.git
-cd REPOSITORIO
+git clone https://github.com/75395252-creator/PROYECTO_FINAL_PROFUNDO.git
+cd PROYECTO_FINAL_PROFUNDO
 ```
 
 ### 2. Backend
@@ -141,6 +141,10 @@ python -m pytest -v
 - En CPU, la primera generación de cada informe puede tardar.
 
 ## Autores
+-Flores Mamani Adams Freddy
+-Gruber Coaquira Gian Carlos
+-Grande Pacompia Efrain
+-Mamaniancco Jack Anaderson 
 
 - [Nombre del integrante]
 
