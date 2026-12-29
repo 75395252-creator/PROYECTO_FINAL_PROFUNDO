@@ -142,6 +142,9 @@ python -m pytest -v
 
 ## Autores
 
-- [Nombre del integrante]
+- Flores Mamani Adams FReddy
+- Gruber Coaquira Gian Carlos
+- Grande Pacompia Efrain
+- Mamaniancco Jack Anderson
 
 Proyecto del curso de Aprendizaje Profundo, Ingeniería de Sistemas, Universidad Nacional del Altiplano – Puno, 2026-II.
